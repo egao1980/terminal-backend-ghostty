@@ -1,7 +1,7 @@
 (defsystem "terminal-backend-ghostty"
   :version "0.3.0"
   :description "terminal-protocol backend on libghostty-vt 1.0 (via ghostty-vt)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("terminal-protocol" "ghostty-vt" "cffi" "trivial-garbage")
   :serial t
